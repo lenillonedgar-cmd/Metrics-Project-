@@ -11,3 +11,14 @@ With the rise of the credibility revolution, Difference-in-Differences (DiD) has
 Among these, Arkhangelsky et al. (2021) introduced Synthetic Difference-in-Differences (SDiD), combining features of DiD and Synthetic Control (SC).
 
 This raises a natural question: **What can SDiD tell us about the credibility of earlier findings?**
+
+## Research Question and Economic Context
+
+In 2004, Di Tella and Schargrodsky exploited a natural experiment in Buenos Aires and found that police presence reduced car thefts by approximately 75% in protected blocks.
+
+Two studies pointed out two potential limitations:
+
+- **Spatial spillovers:** Donohue et al. (2013).
+- **Parallel trends:** Dette and Schumann (2024).
+
+Neither study explored the use of SDiD, providing an opportunity to contribute to this ongoing debate.
