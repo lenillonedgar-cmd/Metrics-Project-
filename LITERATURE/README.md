@@ -1,7 +1,6 @@
 ## References
 
-- Arkhangelsky, Dmitry, Susan Athey, David A. Hirshberg, Guido W. Imbens, and Stefan Wager. 2021. "Synthetic Difference-in-Differences." American Economic Review 111 (12): 4088–4118.
-DOI: 10.1257/aer.20190159
+- Arkhangelsky, Dmitry, Susan Athey, David A. Hirshberg, Guido W. Imbens, and Stefan Wager. 2021. [Synthetic Difference-in-Differences](https://doi.org/10.1257/aer.20190159). *American Economic Review* 111 (12): 4088–4118.
 - Currie, Kleven and Zwiers (2020). [Technology and Big Data Are Changing Economics: Mining Text to Track Methods](https://doi.org/10.1257/pandp.20201058). *AEA Papers and Proceedings*.
 - Dette and Schumann (2024). [Testing for Equivalence of Pre-Trends in Difference-in-Differences Estimation](https://doi.org/10.1080/07350015.2024.2308121). *Journal of Business & Economic Statistics*.
 - Di Tella and Schargrodsky (2004). [Do Police Reduce Crime? Estimates Using the Allocation of Police Forces after a Terrorist Attack](https://doi.org/10.1257/000282804322970733). *American Economic Review*.
